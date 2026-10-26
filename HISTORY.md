@@ -607,7 +607,7 @@ Finally, I want to thank [puffer.ai](https://puffer.ai/) and [comma.ai](https://
 notes on raylib 6.2
 -------------------
 
-After almost 6 months since latest raylib release, here it is a new installment of the library. It was supposed to b just a patch version to address an issue with CMake build system but it took way longer than expected and included +300 changes and improvements.
+After almost 6 months since latest raylib release, here it is a new installment of the library. It was supposed to be just a patch version to address an issue with CMake build system but it took way longer than expected and included +300 changes and improvements.
 
 Some numbers for this release:
 
@@ -689,6 +689,6 @@ Make sure to check raylib [CHANGELOG](https://github.com/raysan5/raylib/blob/mas
 
 Again, I want to **thank all the contributors (+950!**) that helped improving raylib, this time there have been **more than 100 new contributors** sending fixes and improvements!
 
-After 13 years of development, `raylib 6.2` is today probably one of the bests libraries to enjoy **games/tools/graphics/AI programming!**
+After 13 years of development, `raylib 6.2` is today probably one of the best libraries to enjoy **games/tools/graphics/AI programming!**
 
 **Hope you keep enjoying programming with raylib!** :)
