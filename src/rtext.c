@@ -1925,7 +1925,8 @@ char *TextReplaceAlloc(const char *text, const char *search, const char *replace
         for (count = 0; (temp = strstr(insertPoint, search)); count++) insertPoint = temp + searchLen;
 
         // Allocate returning string and point temp to it
-        int tempLen = textLen + (replaceLen - searchLen)*count + 1;
+        int tempLen = textLen + count*(replaceLen - searchLen) + 1;
+
         temp = result = (char *)RL_CALLOC(tempLen, sizeof(char));
 
         // First time through the loop, all the variable are set correctly from here on,
